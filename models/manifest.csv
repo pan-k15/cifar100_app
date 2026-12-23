@@ -1,0 +1,12 @@
+model,kind,feature_set,path,size_mb,test_top1
+Gaussian Naive Bayes (PCA pixels),sklearn,pca,outputs_fine/models/gaussian_naive_bayes_pca_pixels.joblib,0.09,0.1571
+"k-NN, k=10 (PCA pixels)",sklearn,pca,outputs_fine/models/k_nn_k_10_pca_pixels.joblib,7.46,0.11
+Logistic Regression (HOG+colour),sklearn,hog,outputs_fine/models/logistic_regression_hog_colour.joblib,0.29,0.2348
+Linear SVM (HOG+colour),sklearn,hog,outputs_fine/models/linear_svm_hog_colour.joblib,0.29,0.2124
+RBF SVM (HOG+colour),sklearn,hog,outputs_fine/models/rbf_svm_hog_colour.joblib,29.26,0.2458
+Random Forest (HOG+colour),sklearn,hog,outputs_fine/models/random_forest_hog_colour.joblib,206.74,0.2334
+MLP (3 hidden layers),torch,mlp,outputs_fine/models/mlp_3_hidden_layers.pt,35.94,0.3454
+Simple CNN (VGG-style),torch,simple_cnn,outputs_fine/models/simple_cnn_vgg_style.pt,9.54,0.7211
+ResNet-18 (from scratch),torch,resnet18_cifar,outputs_fine/models/resnet_18_from_scratch.pt,44.96,0.7622
+"EfficientNet-B0 (ImageNet, fine-tuned)",torch,efficientnet_b0_cifar,outputs_fine/models/efficientnet_b0_imagenet_fine_tuned.pt,16.84,0.8596
+Pretrained EfficientNet-B0 features + LogReg,sklearn,efficientnet_b0_imagenet_embeddings,outputs_fine/models/pretrained_efficientnet_b0_features_logreg.joblib,1.02,0.7093

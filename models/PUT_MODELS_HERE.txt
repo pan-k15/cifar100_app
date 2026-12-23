@@ -1,0 +1,2 @@
+Copy everything from the notebook's outputs_fine/models/ folder into this folder:
+  *.pt, *.joblib, feature_extractors.joblib, manifest.csv

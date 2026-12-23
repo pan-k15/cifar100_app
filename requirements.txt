@@ -1,0 +1,9 @@
+streamlit>=1.50
+torch>=2.2
+torchvision>=0.17
+scikit-learn      # use the SAME version you trained with (see README)
+scikit-image
+joblib
+numpy
+pandas
+pillow

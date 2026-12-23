@@ -1,0 +1,21 @@
+# Python environments and caches
+/env/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Trained models
+/models/*.pt
+/models/*.joblib
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
